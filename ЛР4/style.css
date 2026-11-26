@@ -1,0 +1,51 @@
+body {
+    /* Початковий фон сторінки */
+    background: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+#appImage {
+    /* Показуємо, що картинка клікабельна */
+    cursor: pointer;
+}
+
+#appImage:hover {
+    /* Додаємо м'який ефект при наведенні */
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    padding: clamp(1rem, 2vw, 1.5rem);
+    border-radius: 24px;
+}
+
+.card__button {
+    /* Прибираємо стандартну рамку кнопки */
+    border: none;
+
+    /* Робимо кнопку округлою */
+    border-radius: 999px;
+}
+
+.card__button:hover {
+    /* Додаємо hover-ефект для кнопки */
+    scale: 1.03;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18);
+    padding: clamp(1rem, 2vw, 1.5rem);
+    border-radius: 24px;
+    background: lightgray;
+}
+
+.modal-overlay {
+    /* Розтягуємо затемнення на весь екран */
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.hidden {
+    /* Ховаємо елемент до моменту відкриття */
+    display: none;
+}
