@@ -48,7 +48,7 @@ document.addEventListener("DOMContentLoaded", function () {
         isIn = !isIn;
 
         // Оновлюємо лічильник натискань
-        count++;
+        count += 2;
         clickCount.textContent = "Кількість натискань: " + count;
     });
 
