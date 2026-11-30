@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Мобільний застосунок</h1>
+
+    <p>Натисніть на картинку, щоб змінити зображення:</p>
+    <!-- Зображення змінюється при кліку між іконкою чату та дзвінка -->
+    <img id="appImage" src="images/chat.png" alt="Іконка чату" width="100">
+
+    <h3>Натисніть на кнопку, щоб змінити текст:</h3>
+    <!-- Лічильник натискань на кнопку -->
+    <p id="clickCount">Кількість натискань: 0</p>
+
+    <!-- Кнопка змінює свій текст, статус користувача і повідомлення -->
+    <button id="appButton" class="card__button">Увійти</button>
+
+    <p>Статус користувача:</p>
+    <!-- Параграф для виводу статусу користувача -->
+    <p id="userStatus">Користувач офлайн</p>
+
+    <p>Повідомлення:</p>
+    <!-- Блок div для виводу повідомлення -->
+    <div id="messageBox">Немає нових повідомлень</div>
+
+    <h3>Модальне діалогове вікно:</h3>
+    <p>Натисніть на кнопку, щоб викликати модальне діалогове вікно:</p>
+    <!-- Кнопка відкриває модальне вікно -->
+    <button id="openModalBtn" class="card__button">Відкрити модальне вікно</button>
+
+    <!-- Тут виводиться персоналізоване привітання після введення імені -->
+    <div id="greetingResult"></div>
+
+    <!-- Затемнений фон і контейнер модального вікна -->
+    <div id="modalOverlay" class="modal-overlay hidden">
+        <div class="modal">
+            <!-- Поле введення імені користувача -->
+            <input type="text" id="userNameInput" placeholder="Введіть ім'я">
+
+            <!-- Кнопка підтверджує введене ім'я -->
+            <button id="saveNameBtn">Підтвердити</button>
+
+            <!-- Кнопка закриває модальне вікно -->
+            <button id="closeModalBtn">Закрити</button>
+        </div>
+    </div>
+
+    <p>Натисніть на кнопку, щоб змінити фон:</p>
+    <!-- Кнопка циклічно змінює фон сторінки між трьома кольорами -->
+    <button class="card__button" id="themeButton">Змінити фон</button>
+    <!-- Підключення JavaScript-файлу -->
+    <script src="script.js"></script>
+</body>
+</html>
