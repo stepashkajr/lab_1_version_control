@@ -1,3 +1,4 @@
+// Перевірка автоматичного запуску тестів у GitHub Actions.
 document.addEventListener("DOMContentLoaded", function () {
     // Знаходимо картинку для першого завдання
     const appImage = document.getElementById("appImage");
